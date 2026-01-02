@@ -1,0 +1,12 @@
+{
+  "name": "minio-lock-test",
+  "version": "1.0.0",
+  "description": "MinIO resource lock issue reproduction",
+  "main": "reproduce-lock.js",
+  "scripts": {
+    "test": "node reproduce-lock.js"
+  },
+  "dependencies": {
+    "minio": "^8.0.1"
+  }
+}
